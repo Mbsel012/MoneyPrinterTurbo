@@ -1,4 +1,18 @@
 [app]
+
+########## Kokoro TTS (free, offline) — Cifra Clara mode
+# Voice names: kokoro:ef_dora-Female (Spanish), kokoro:em_alex-Male, kokoro:af_heart-Female (English)...
+# Model files download automatically the first time to resource/kokoro/ (~350 MB).
+# kokoro_model_path = ""
+# kokoro_voices_path = ""
+# Spanish accent: "es-419" = Latin American (default), "es" = Spain
+# kokoro_lang = "es-419"
+# Extra words the voice should read differently (subtitles keep the original spelling):
+# kokoro_respell = { "SAT" = "sat", "CURP" = "curp" }
+# Silence (seconds) at the start, between lines, and at the end
+# kokoro_lead_silence = 0.25
+# kokoro_gap_silence = 0.38
+# kokoro_tail_silence = 0.6
 video_source = "pexels" # "pexels" or "pixabay"
 
 # 是否隐藏配置面板

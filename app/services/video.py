@@ -700,6 +700,11 @@ def wrap_text(text, max_width, font="Arial", fontsize=60):
     # 字幕换行必须在真正创建 TextClip 前完成，否则 MoviePy 只会按原始文本
     # 计算渲染区域。这里用 PIL 按当前字体和字号测量宽度，确保每一行都尽量
     # 控制在视频可用宽度内，避免大字号或中文长句直接溢出画面。
+    if "\n" in text:
+        # Bilingual subtitles: wrap each language line on its own.
+        parts = [wrap_text(p, max_width, font, fontsize) for p in text.split("\n") if p.strip()]
+        return "\n".join(p[0] for p in parts), sum(p[1] for p in parts)
+
     font = ImageFont.truetype(font, fontsize)
     max_width = int(max_width)
 

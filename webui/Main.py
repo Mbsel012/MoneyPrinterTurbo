@@ -752,6 +752,13 @@ with left_panel:
         params.video_script = st.text_area(
             tr("Video Script"), value=st.session_state["video_script"], height=280
         )
+        params.video_script_translation = st.text_area(
+            "Subtitle translation (optional, Kokoro voices) — one line per script line",
+            value=st.session_state.get("video_script_translation", ""),
+            height=140,
+            help="Write the script one sentence per line, then the English (or other) "
+            "translation here with the same number of lines. Each subtitle shows both.",
+        )
         if st.button(tr("Generate Video Keywords"), key="auto_generate_terms"):
             if not params.video_script:
                 st.error(tr("Please Enter the Video Subject"))
@@ -907,6 +914,7 @@ with middle_panel:
             ("siliconflow", "SiliconFlow TTS"),
             ("gemini-tts", "Google Gemini TTS"),
             ("mimo-tts", "Xiaomi MiMo TTS"),
+            ("kokoro", "Kokoro TTS (free, offline)"),
         ]
 
         # 获取保存的TTS服务器，默认为v1
@@ -943,6 +951,8 @@ with middle_panel:
         elif selected_tts_server == "mimo-tts":
             # 获取 Xiaomi MiMo TTS 的预置音色列表
             filtered_voices = voice.get_mimo_voices()
+        elif selected_tts_server == "kokoro":
+            filtered_voices = voice.get_kokoro_voices()
         else:
             # 获取Azure的声音列表
             all_voices = voice.get_all_azure_voices(filter_locals=None)

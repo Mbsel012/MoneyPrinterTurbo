@@ -195,6 +195,17 @@ def is_gemini_voice(voice_name: str):
     return voice_name.startswith("gemini:")
 
 
+def is_kokoro_voice(voice_name: str):
+    """Kokoro TTS (offline, free). Format: kokoro:ef_dora-Female"""
+    return voice_name.startswith("kokoro:")
+
+
+def get_kokoro_voices() -> list[str]:
+    from app.services.cifra_clara.kokoro_tts import get_kokoro_voices as _voices
+
+    return _voices()
+
+
 def is_mimo_voice(voice_name: str):
     """检查是否是 Xiaomi MiMo TTS 的声音"""
     return voice_name.startswith("mimo:")
@@ -317,6 +328,11 @@ def tts(
             audio_duration_seconds=duration_seconds,
         )
 
+    if is_kokoro_voice(voice_name):
+        from app.services.cifra_clara.kokoro_tts import kokoro_tts
+
+        kokoro_voice = voice_name.split(":", 1)[1].split("-")[0]
+        return kokoro_tts(text, kokoro_voice, voice_rate, voice_file)
     if is_azure_v2_voice(voice_name):
         return azure_tts_v2(text, voice_name, voice_file)
     elif is_siliconflow_voice(voice_name):

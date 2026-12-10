@@ -141,6 +141,19 @@ def generate_subtitle(task_id, params, video_script, sub_maker, audio_file):
     subtitle_provider = config.app.get("subtitle_provider", "edge").strip().lower()
     logger.info(f"\n\n## generating subtitle, provider: {subtitle_provider}")
 
+    cifra_cues = getattr(sub_maker, "cifra_cues", None)
+    if cifra_cues:
+        # Kokoro synthesizes line by line, so the timing is exact: no matching,
+        # no Whisper. Adds the English line under each Spanish line when given.
+        from app.services.cifra_clara import subtitles as cc_subtitles
+
+        cc_subtitles.write_srt(
+            cifra_cues,
+            subtitle_path,
+            translation=getattr(params, "video_script_translation", "") or "",
+        )
+        return subtitle_path
+
     subtitle_fallback = False
     if subtitle_provider == "edge":
         voice.create_subtitle(

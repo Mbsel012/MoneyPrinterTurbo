@@ -1,0 +1,122 @@
+{
+  "_comment": "Cifra Clara Shorts. Put whiteboard clips/images for each Short in episodes/media/<slug>/ (they play in name order). One English line per Spanish line.",
+  "defaults": {
+    "aspect": "9:16",
+    "voice": "kokoro:ef_dora-Female",
+    "rate": 0.92,
+    "bgm": "random",
+    "font_size": 54
+  },
+  "videos": [
+    {
+      "slug": "short1-cafe-730",
+      "title": "Este café de $2 te cuesta $730 ☕ #shorts",
+      "description": "Los gastos hormiga: compras pequeñas que suman mucho. Calcula el tuyo: precio × veces por semana × 52. Video completo: Finanzas desde Cero, Empieza aquí.",
+      "lines": [
+        [
+          "Este café de dos dólares te cuesta setecientos treinta dólares.",
+          "This two-dollar coffee costs you seven hundred thirty dollars."
+        ],
+        [
+          "Sí, porque si lo compras todos los días, son sesenta dólares al mes, y setecientos treinta al año.",
+          "Yes, because if you buy it every day, that's sixty dollars a month, and seven hundred thirty a year."
+        ],
+        [
+          "A esto se le llama gasto hormiga: compras pequeñas que haces casi sin pensarlo.",
+          "This is called an 'ant expense': small purchases you make almost without thinking."
+        ],
+        [
+          "Para calcular el tuyo: precio, por veces a la semana, por cincuenta y dos.",
+          "To calculate yours: price, times how often per week, times fifty-two."
+        ],
+        [
+          "Un refresco de un dólar cincuenta, cinco veces por semana: trescientos noventa dólares al año.",
+          "A one-dollar-fifty soda, five times a week: three hundred ninety dollars a year."
+        ],
+        [
+          "No tienes que dejarlo. Redúcelo a la mitad, y ese dinero se queda contigo.",
+          "You don't have to quit it. Cut it in half, and that money stays with you."
+        ],
+        [
+          "¿Cuál es tu gasto hormiga? Te leo en los comentarios. El video completo está en el canal.",
+          "What's your ant expense? I'll read you in the comments. The full video is on the channel."
+        ]
+      ],
+      "materials": [
+        "media/short1-cafe-730"
+      ]
+    },
+    {
+      "slug": "short2-reto-7-dias",
+      "title": "Si el dinero no te alcanza, haz esto 7 días 📒 #shorts",
+      "description": "El reto de 7 días: anota cada gasto (fecha, en qué, cuánto) y descubre a dónde se va tu dinero. Plantilla gratis de la FDIC en el video completo: Finanzas desde Cero, Empieza aquí.",
+      "lines": [
+        [
+          "Si el dinero nunca te alcanza, haz este reto durante siete días.",
+          "If your money never lasts, do this challenge for seven days."
+        ],
+        [
+          "Anota cada gasto en el momento: la fecha, en qué gastaste y cuánto.",
+          "Write down every expense right away: the date, what you spent on and how much."
+        ],
+        [
+          "Regla uno: todo cuenta, incluso un dólar.",
+          "Rule one: everything counts, even one dollar."
+        ],
+        [
+          "Regla dos: anota en el momento, no en la noche.",
+          "Rule two: write it down right away, not at night."
+        ],
+        [
+          "Regla tres: no te culpes. Solo observa.",
+          "Rule three: don't blame yourself. Just observe."
+        ],
+        [
+          "María lo hizo, y descubrió veinte dólares a la semana en botanas, refrescos y envíos: unos ochenta y seis dólares al mes.",
+          "María did it, and found twenty dollars a week in snacks, sodas and delivery: about eighty-six dollars a month."
+        ],
+        [
+          "Empieza hoy, desde tu próxima compra. El video completo está en el canal.",
+          "Start today, from your next purchase. The full video is on the channel."
+        ]
+      ],
+      "materials": [
+        "media/short2-reto-7-dias"
+      ]
+    },
+    {
+      "slug": "short3-85-perdidos",
+      "title": "Gana $600, gasta $515… ¿y le quedan $0? 🤔 #shorts",
+      "description": "La cuenta más importante del dinero: ingreso − gastos = lo que te queda. ¿Dónde estaban los $85 de María? Video completo: Finanzas desde Cero, Empieza aquí.",
+      "lines": [
+        [
+          "María gana seiscientos dólares, gasta quinientos quince… y le quedan cero. ¿Dónde está el resto?",
+          "María earns six hundred dollars, spends five hundred fifteen… and has zero left. Where's the rest?"
+        ],
+        [
+          "Renta, doscientos cincuenta. Comida, ciento ochenta. Pasajes, sesenta. Teléfono, veinticinco.",
+          "Rent, two hundred fifty. Food, one hundred eighty. Transport, sixty. Phone, twenty-five."
+        ],
+        [
+          "Deberían sobrarle ochenta y cinco dólares cada mes. Pero desaparecen.",
+          "She should have eighty-five dollars left every month. But it disappears."
+        ],
+        [
+          "La regla más importante del dinero es esta: ingreso, menos gastos, es igual a lo que te queda.",
+          "The most important money rule is this: income, minus expenses, equals what you have left."
+        ],
+        [
+          "Si no sabes a dónde se va lo que sobra, se va en gastos pequeños que no anotas.",
+          "If you don't know where the extra goes, it goes on small expenses you don't write down."
+        ],
+        [
+          "¿Quieres saber dónde estaban los ochenta y cinco dólares de María? Mira el video completo en el canal.",
+          "Want to know where María's eighty-five dollars were? Watch the full video on the channel."
+        ]
+      ],
+      "materials": [
+        "media/short3-85-perdidos"
+      ]
+    }
+  ]
+}

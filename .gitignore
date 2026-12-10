@@ -34,3 +34,7 @@ debug_*.py
 test_*.py
 !test/services/test_*.py
 streamlit.log
+
+# Cifra Clara mode
+/resource/kokoro/
+/cifra_clara/output/

@@ -72,6 +72,9 @@ class VideoParams(BaseModel):
 
     video_subject: str
     video_script: str = ""  # Script used to generate the video
+    # Optional translation shown as a 2nd subtitle line (Kokoro voices only).
+    # One line per script line, same order: line N translates script line N.
+    video_script_translation: Optional[str] = ""
     video_terms: Optional[str | list] = None  # Keywords used to generate the video
     video_aspect: Optional[VideoAspect] = VideoAspect.portrait.value
     video_concat_mode: Optional[VideoConcatMode] = VideoConcatMode.random.value

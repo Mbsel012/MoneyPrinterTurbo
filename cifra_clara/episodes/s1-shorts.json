@@ -1,0 +1,460 @@
+{
+  "defaults": {
+    "aspect": "9:16"
+  },
+  "videos": [
+    {
+      "slug": "s1e01-a-dond-01-llega-el-dia-20-y-ya-no-hay-dinero",
+      "title": "Llega el día 20 y ya no hay dinero",
+      "lines": [
+        [
+          "Te presento a María. Gana seiscientos dólares al mes, o su equivalente en su moneda.",
+          "Meet María. She earns six hundred dollars a month, or the equivalent in her currency."
+        ],
+        [
+          "Cada mes le pasa lo mismo: llega el día veinte y ya no le queda dinero.",
+          "Every month the same thing happens: day twenty arrives and she has no money left."
+        ],
+        [
+          "Si a ti también te pasa, no te preocupes. No es porque seas malo con el dinero: es porque casi nadie nos enseñó cómo funciona.",
+          "If it happens to you too, don't worry. It's not because you're bad with money: it's because almost nobody taught us how it works."
+        ]
+      ],
+      "materials": [
+        "media/s1e01-a-dond-01-llega-el-dia-20-y-ya-no-hay-dinero"
+      ]
+    },
+    {
+      "slug": "s1e01-a-dond-02-dos-palabras-para-empezar",
+      "title": "Dos palabras para empezar",
+      "lines": [
+        [
+          "Para entender tu dinero solo necesitas dos palabras.",
+          "To understand your money you only need two words."
+        ],
+        [
+          "La primera es ingreso: todo el dinero que entra a tus manos. Tu sueldo, las propinas, lo que ganas vendiendo algo.",
+          "The first is income: all the money that comes into your hands. Your salary, tips, what you earn selling something."
+        ],
+        [
+          "La segunda es gasto: todo el dinero que sale. La renta, la comida, el pasaje, una golosina.",
+          "The second is expense: all the money that goes out. Rent, food, bus fare, a snack."
+        ]
+      ],
+      "materials": [
+        "media/s1e01-a-dond-02-dos-palabras-para-empezar"
+      ]
+    },
+    {
+      "slug": "s1e01-a-dond-03-la-cuenta-mas-importante",
+      "title": "La cuenta más importante",
+      "lines": [
+        [
+          "Ahora, la cuenta más importante de todas: ingreso menos gastos es igual a lo que te queda.",
+          "Now, the most important calculation of all: income minus expenses equals what you have left."
+        ],
+        [
+          "Si te queda algo, puedes ahorrarlo. Si te falta, tienes que pedir prestado.",
+          "If you have something left, you can save it. If you're short, you have to borrow."
+        ],
+        [
+          "Y lo que pides prestado se llama deuda: dinero que debes y que tendrás que devolver, muchas veces con un costo extra.",
+          "And what you borrow is called debt: money you owe and will have to pay back, often with an extra cost."
+        ]
+      ],
+      "materials": [
+        "media/s1e01-a-dond-03-la-cuenta-mas-importante"
+      ]
+    },
+    {
+      "slug": "s1e01-a-dond-04-las-cuentas-de-maria",
+      "title": "Las cuentas de María",
+      "lines": [
+        [
+          "Veamos las cuentas de María. Entran seiscientos dólares.",
+          "Let's look at María's numbers. Six hundred dollars come in."
+        ],
+        [
+          "Salen doscientos cincuenta de renta, ciento ochenta de comida, sesenta de pasajes y veinticinco de teléfono.",
+          "Out go two hundred fifty for rent, one hundred eighty for food, sixty for transportation and twenty-five for her phone."
+        ],
+        [
+          "Y hay ochenta y cinco dólares más que se van en «otros». María no sabe exactamente en qué.",
+          "And there are eighty-five more dollars that go to 'other'. María doesn't know exactly on what."
+        ],
+        [
+          "Al final del mes le queda cero. Ese misterio de ochenta y cinco dólares es justo donde está la oportunidad.",
+          "At the end of the month she has zero left. That eighty-five-dollar mystery is exactly where the opportunity is."
+        ]
+      ],
+      "materials": [
+        "media/s1e01-a-dond-04-las-cuentas-de-maria"
+      ]
+    },
+    {
+      "slug": "s1e01-a-dond-05-gastos-fijos-y-variables",
+      "title": "Gastos fijos y variables",
+      "lines": [
+        [
+          "Hay dos tipos de gastos. Los gastos fijos son los que pagas casi igual cada mes, como la renta o el plan del teléfono.",
+          "There are two types of expenses. Fixed expenses are the ones you pay almost the same every month, like rent or your phone plan."
+        ],
+        [
+          "Los gastos variables cambian según lo que decides cada día, como la comida fuera de casa, las salidas o las compras pequeñas.",
+          "Variable expenses change depending on what you decide each day, like eating out, going out or small purchases."
+        ],
+        [
+          "Los fijos son difíciles de cambiar rápido. Los variables, en cambio, dependen de ti. Ahí es donde puedes empezar.",
+          "Fixed ones are hard to change quickly. Variable ones, on the other hand, depend on you. That's where you can start."
+        ]
+      ],
+      "materials": [
+        "media/s1e01-a-dond-05-gastos-fijos-y-variables"
+      ]
+    },
+    {
+      "slug": "s1e01-a-dond-06-el-primer-paso-es-ver",
+      "title": "El primer paso es ver",
+      "lines": [
+        [
+          "La Oficina para la Protección Financiera del Consumidor de Estados Unidos lo resume así: primero, conoce de dónde viene tu dinero; después, a dónde va.",
+          "The U.S. Consumer Financial Protection Bureau puts it this way: first, know where your money comes from; then, where it goes."
+        ],
+        [
+          "No necesitas ganar más para empezar a mejorar. Primero necesitas ver con claridad lo que ya tienes.",
+          "You don't need to earn more to start improving. First you need to see clearly what you already have."
+        ]
+      ],
+      "materials": [
+        "media/s1e01-a-dond-06-el-primer-paso-es-ver"
+      ]
+    },
+    {
+      "slug": "s1e01-a-dond-07-tu-tarea-de-hoy",
+      "title": "Tu tarea de hoy",
+      "lines": [
+        [
+          "Tu tarea de hoy es muy sencilla. Toma un papel o tu celular.",
+          "Your task for today is very simple. Grab a piece of paper or your phone."
+        ],
+        [
+          "Escribe cuánto ganas al mes y tus cinco gastos más grandes. Nada más.",
+          "Write down how much you earn per month and your five biggest expenses. That's all."
+        ],
+        [
+          "Y una pregunta para los comentarios: el pago de la renta, ¿es un gasto fijo o variable?",
+          "And a question for the comments: is paying rent a fixed or a variable expense?"
+        ],
+        [
+          "En el próximo episodio vamos a descubrir a dónde se fueron los ochenta y cinco dólares de María. Suscríbete para no perdértelo.",
+          "In the next episode we'll find out where María's eighty-five dollars went. Subscribe so you don't miss it."
+        ]
+      ],
+      "materials": [
+        "media/s1e01-a-dond-07-tu-tarea-de-hoy"
+      ]
+    },
+    {
+      "slug": "s1e02-reto-7-01-el-misterio-de-los-85",
+      "title": "El misterio de los $85",
+      "lines": [
+        [
+          "En el episodio anterior, María descubrió que ochenta y cinco dólares al mes se le escapaban sin saber en qué.",
+          "In the last episode, María discovered that eighty-five dollars a month slipped away without her knowing on what."
+        ],
+        [
+          "Hoy vamos a resolver ese misterio con un reto muy fácil de siete días.",
+          "Today we'll solve that mystery with a very easy seven-day challenge."
+        ],
+        [
+          "Porque lo que no puedes ver, no lo puedes cambiar.",
+          "Because what you can't see, you can't change."
+        ]
+      ],
+      "materials": [
+        "media/s1e02-reto-7-01-el-misterio-de-los-85"
+      ]
+    },
+    {
+      "slug": "s1e02-reto-7-02-que-es-registrar",
+      "title": "¿Qué es registrar?",
+      "lines": [
+        [
+          "Registrar un gasto significa anotarlo en el momento en que lo haces.",
+          "Recording an expense means writing it down at the moment you make it."
+        ],
+        [
+          "Solo necesitas tres datos: la fecha, en qué gastaste y cuánto.",
+          "You only need three details: the date, what you spent on and how much."
+        ],
+        [
+          "Por ejemplo: lunes, refresco, un dólar con cincuenta.",
+          "For example: Monday, soda, one dollar fifty."
+        ]
+      ],
+      "materials": [
+        "media/s1e02-reto-7-02-que-es-registrar"
+      ]
+    },
+    {
+      "slug": "s1e02-reto-7-03-elige-tu-herramienta",
+      "title": "Elige tu herramienta",
+      "lines": [
+        [
+          "Puedes usar una libreta, las notas de tu celular o una hoja de cálculo.",
+          "You can use a notebook, your phone's notes or a spreadsheet."
+        ],
+        [
+          "La FDIC, la agencia que protege los depósitos bancarios en Estados Unidos, tiene un diario de gastos gratuito en español. El enlace está en la descripción.",
+          "The FDIC, the agency that protects bank deposits in the United States, has a free spending diary in Spanish. The link is in the description."
+        ],
+        [
+          "La mejor herramienta no es la más bonita: es la que sí vas a usar todos los días.",
+          "The best tool isn't the prettiest one: it's the one you'll actually use every day."
+        ]
+      ],
+      "materials": [
+        "media/s1e02-reto-7-03-elige-tu-herramienta"
+      ]
+    },
+    {
+      "slug": "s1e02-reto-7-04-las-reglas-del-reto",
+      "title": "Las reglas del reto",
+      "lines": [
+        [
+          "Las reglas son cuatro. Uno: hazlo durante siete días seguidos.",
+          "There are four rules. One: do it for seven days in a row."
+        ],
+        [
+          "Dos: todo cuenta, incluso un dólar. Los gastos pequeños son los que más se esconden.",
+          "Two: everything counts, even one dollar. Small expenses are the ones that hide the most."
+        ],
+        [
+          "Tres: anota en el momento, porque al final del día ya no te acuerdas.",
+          "Three: write it down right away, because by the end of the day you won't remember."
+        ],
+        [
+          "Y cuatro: no te culpes por lo que veas. El objetivo es entender, no castigarte.",
+          "And four: don't blame yourself for what you see. The goal is to understand, not to punish yourself."
+        ]
+      ],
+      "materials": [
+        "media/s1e02-reto-7-04-las-reglas-del-reto"
+      ]
+    },
+    {
+      "slug": "s1e02-reto-7-05-lo-que-descubrio-maria",
+      "title": "Lo que descubrió María",
+      "lines": [
+        [
+          "Después de siete días, María sumó sus gastos pequeños.",
+          "After seven days, María added up her small expenses."
+        ],
+        [
+          "Seis dólares en snacks, cinco en refrescos, seis en costos de envío de comida y tres en pasajes extra.",
+          "Six dollars on snacks, five on sodas, six on food delivery fees and three on extra fares."
+        ],
+        [
+          "En total, veinte dólares en una semana. Como un mes tiene un poco más de cuatro semanas, eso son unos ochenta y seis dólares al mes.",
+          "In total, twenty dollars in one week. Since a month has a little over four weeks, that's about eighty-six dollars a month."
+        ],
+        [
+          "¡Misterio resuelto! Ahí estaban sus ochenta y cinco dólares.",
+          "Mystery solved! There were her eighty-five dollars."
+        ]
+      ],
+      "materials": [
+        "media/s1e02-reto-7-05-lo-que-descubrio-maria"
+      ]
+    },
+    {
+      "slug": "s1e02-reto-7-06-agrupa-en-categorias",
+      "title": "Agrupa en categorías",
+      "lines": [
+        [
+          "Al final de la semana, agrupa tus gastos en categorías. Una categoría es un grupo de gastos parecidos, como comida, transporte o gustos.",
+          "At the end of the week, group your expenses into categories. A category is a group of similar expenses, like food, transportation or treats."
+        ],
+        [
+          "Después, marca con un color los gastos que no eran necesarios. Así verás rápido dónde puedes ahorrar.",
+          "Then mark in one color the expenses that weren't necessary. That way you'll quickly see where you can save."
+        ]
+      ],
+      "materials": [
+        "media/s1e02-reto-7-06-agrupa-en-categorias"
+      ]
+    },
+    {
+      "slug": "s1e02-reto-7-07-tu-tarea-de-hoy",
+      "title": "Tu tarea de hoy",
+      "lines": [
+        [
+          "Tu tarea es empezar el reto hoy mismo, no el lunes. Desde tu próxima compra.",
+          "Your task is to start the challenge today, not on Monday. Starting with your next purchase."
+        ],
+        [
+          "Y para los comentarios: ¿cuál crees que será tu categoría más grande? Al final de la semana, compara tu respuesta con la realidad.",
+          "And for the comments: which do you think will be your biggest category? At the end of the week, compare your answer with reality."
+        ],
+        [
+          "En el próximo episodio hablaremos de los gastos hormiga, los pequeños gastos que se comen tu dinero. Suscríbete a Cifra Clara.",
+          "In the next episode we'll talk about 'ant expenses', the small expenses that eat your money. Subscribe to Cifra Clara."
+        ]
+      ],
+      "materials": [
+        "media/s1e02-reto-7-07-tu-tarea-de-hoy"
+      ]
+    },
+    {
+      "slug": "s1e03-gastos-01-2-no-parecen-nada",
+      "title": "$2 no parecen nada…",
+      "lines": [
+        [
+          "Un café de dos dólares no parece nada, ¿verdad?",
+          "A two-dollar coffee doesn't seem like anything, right?"
+        ],
+        [
+          "Pero si lo compras todos los días, son unos sesenta dólares al mes.",
+          "But if you buy it every day, that's about sixty dollars a month."
+        ],
+        [
+          "Y en un año, setecientos treinta dólares. Con eso, María podría pagar casi tres meses de renta.",
+          "And in a year, seven hundred thirty dollars. With that, María could pay almost three months of rent."
+        ]
+      ],
+      "materials": [
+        "media/s1e03-gastos-01-2-no-parecen-nada"
+      ]
+    },
+    {
+      "slug": "s1e03-gastos-02-que-son-los-gastos-hormiga",
+      "title": "¿Qué son los gastos hormiga?",
+      "lines": [
+        [
+          "A esto se le llama gastos hormiga: compras pequeñas que haces casi todos los días, casi sin pensarlo.",
+          "These are called 'ant expenses': small purchases you make almost every day, almost without thinking."
+        ],
+        [
+          "Se llaman así porque son como las hormigas: cada una es pequeña, pero juntas pueden llevarse mucho.",
+          "They're called that because they're like ants: each one is small, but together they can carry away a lot."
+        ]
+      ],
+      "materials": [
+        "media/s1e03-gastos-02-que-son-los-gastos-hormiga"
+      ]
+    },
+    {
+      "slug": "s1e03-gastos-03-los-mas-comunes",
+      "title": "Los más comunes",
+      "lines": [
+        [
+          "La CONDUSEF, la autoridad financiera de México, menciona entre los más comunes el café, el agua o los refrescos, y la comida que compramos en el trabajo.",
+          "CONDUSEF, Mexico's financial authority, lists among the most common ones coffee, water or sodas, and the food we buy at work."
+        ],
+        [
+          "También cuentan los costos de envío de comida y las comisiones del cajero.",
+          "Delivery fees and ATM fees also count."
+        ],
+        [
+          "Una comisión es un cobro por un servicio, por ejemplo, cuando sacas dinero de un cajero que no es de tu banco.",
+          "A fee is a charge for a service, for example, when you withdraw cash from an ATM that isn't your bank's."
+        ]
+      ],
+      "materials": [
+        "media/s1e03-gastos-03-los-mas-comunes"
+      ]
+    },
+    {
+      "slug": "s1e03-gastos-04-la-calculadora-hormiga",
+      "title": "La calculadora hormiga",
+      "lines": [
+        [
+          "Hay una cuenta fácil para ver cuánto te cuesta de verdad un gasto hormiga.",
+          "There's an easy calculation to see how much an ant expense really costs you."
+        ],
+        [
+          "Multiplica el precio por las veces que lo compras a la semana, y luego por cincuenta y dos, que son las semanas del año.",
+          "Multiply the price by how many times a week you buy it, and then by fifty-two, the number of weeks in a year."
+        ],
+        [
+          "Un refresco de un dólar cincuenta, cinco veces por semana, son trescientos noventa dólares al año.",
+          "A one-dollar-fifty soda, five times a week, is three hundred ninety dollars a year."
+        ],
+        [
+          "Un snack de un dólar todos los días, trescientos sesenta y cuatro.",
+          "A one-dollar snack every day, three hundred sixty-four."
+        ]
+      ],
+      "materials": [
+        "media/s1e03-gastos-04-la-calculadora-hormiga"
+      ]
+    },
+    {
+      "slug": "s1e03-gastos-05-cuanto-pueden-sumar",
+      "title": "¿Cuánto pueden sumar?",
+      "lines": [
+        [
+          "En México, algunas estimaciones hablan de que los gastos hormiga pueden llegar a cerca del doce por ciento de lo que gana una persona.",
+          "In Mexico, some estimates say ant expenses can reach about twelve percent of what a person earns."
+        ],
+        [
+          "Para María, eso serían unos setenta y dos dólares al mes. Muy parecido a lo que encontró en su reto de siete días.",
+          "For María, that would be about seventy-two dollars a month. Very close to what she found in her seven-day challenge."
+        ]
+      ],
+      "materials": [
+        "media/s1e03-gastos-05-cuanto-pueden-sumar"
+      ]
+    },
+    {
+      "slug": "s1e03-gastos-06-no-se-trata-de-prohibir",
+      "title": "No se trata de prohibir",
+      "lines": [
+        [
+          "Ojo: no se trata de prohibirte todo. Un gusto pequeño también es importante.",
+          "Careful: it's not about banning everything. A small treat matters too."
+        ],
+        [
+          "Antes de comprar, hazte tres preguntas. ¿Está dentro de mi presupuesto? ¿Lo necesito o solo lo quiero? ¿Puedo conseguirlo más barato?",
+          "Before buying, ask yourself three questions. Is it within my budget? Do I need it or just want it? Can I get it cheaper?"
+        ],
+        [
+          "Un presupuesto es simplemente un plan de cuánto vas a gastar en cada cosa.",
+          "A budget is simply a plan for how much you'll spend on each thing."
+        ],
+        [
+          "Por ejemplo, llevar café de casa o una botella de agua puede reducir ese gasto a la mitad.",
+          "For example, bringing coffee from home or a water bottle can cut that expense in half."
+        ]
+      ],
+      "materials": [
+        "media/s1e03-gastos-06-no-se-trata-de-prohibir"
+      ]
+    },
+    {
+      "slug": "s1e03-gastos-07-tu-tarea-de-hoy",
+      "title": "Tu tarea de hoy",
+      "lines": [
+        [
+          "Tu tarea: busca en tu registro de la semana tu gasto hormiga número uno.",
+          "Your task: look in your weekly record for your number one ant expense."
+        ],
+        [
+          "Calcula cuánto te cuesta al año con la calculadora hormiga, y decide reducirlo a la mitad, no a cero.",
+          "Calculate how much it costs you per year with the ant calculator, and decide to cut it in half, not to zero."
+        ],
+        [
+          "Cuéntame en los comentarios cuál es tu gasto hormiga y cuánto te sale al año.",
+          "Tell me in the comments what your ant expense is and how much it adds up to per year."
+        ],
+        [
+          "En el próximo episodio: necesidad o deseo, cómo decidir antes de comprar. Suscríbete a Cifra Clara.",
+          "In the next episode: need or want, how to decide before buying. Subscribe to Cifra Clara."
+        ]
+      ],
+      "materials": [
+        "media/s1e03-gastos-07-tu-tarea-de-hoy"
+      ]
+    }
+  ]
+}
