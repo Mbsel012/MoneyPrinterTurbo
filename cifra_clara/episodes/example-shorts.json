@@ -1,9 +1,9 @@
 {
-  "_comment": "Cifra Clara Shorts. Put whiteboard clips/images for each Short in episodes/media/<slug>/ (they play in name order). One English line per Spanish line.",
+  "_comment": "Cifra Clara Shorts. Whiteboard clips: python cifra_clara/whiteboard/export_clips.py <this file> (writes media/<slug>/). One English line per Spanish line.",
   "defaults": {
     "aspect": "9:16",
     "voice": "kokoro:ef_dora-Female",
-    "rate": 0.92,
+    "rate": 0.98,
     "bgm": "random",
     "font_size": 54
   },

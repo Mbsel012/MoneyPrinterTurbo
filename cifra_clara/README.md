@@ -46,6 +46,16 @@ ffmpeg must be installed (Windows: the one-click package includes it).
    (mp4/mov/png/jpg), played **in name order**: `01.png`, `02.mp4`…
 
 2. Put your whiteboard clips or images in `episodes/media/<slug>/`.
+   The 3 example Shorts already have theirs. To make a whiteboard clip from a
+   drawing in `whiteboard/shorts.py` (timed to the same voice, so each doodle
+   lands on its line):
+
+   ```bash
+   cd cifra_clara/whiteboard && npm install && cd ../..   # fonts, once
+   pip install playwright && playwright install chromium   # once
+   python cifra_clara/whiteboard/export_clips.py cifra_clara/episodes/example-shorts.json
+   ```
+   Change a line's words → export the clip again, so the timing still matches.
 
 3. Render:
 

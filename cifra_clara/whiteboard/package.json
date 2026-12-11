@@ -1,0 +1,10 @@
+{
+  "name": "cifra-clara-whiteboard-fonts",
+  "private": true,
+  "description": "Fonts for the whiteboard drawings. Run: npm install",
+  "dependencies": {
+    "@fontsource/fraunces": "^5.0.0",
+    "@fontsource/patrick-hand": "^5.0.0",
+    "@fontsource/permanent-marker": "^5.0.0"
+  }
+}

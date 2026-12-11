@@ -38,3 +38,5 @@ streamlit.log
 # Cifra Clara mode
 /resource/kokoro/
 /cifra_clara/output/
+/cifra_clara/whiteboard/node_modules/
+/cifra_clara/whiteboard/package-lock.json

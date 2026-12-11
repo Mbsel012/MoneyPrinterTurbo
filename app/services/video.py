@@ -942,6 +942,12 @@ def generate_video(
     audio_clip = AudioFileClip(audio_path).with_effects(
         [afx.MultiplyVolume(params.voice_volume)]
     )
+    # Looping clips to cover the narration can overshoot by almost a whole clip
+    # (a 36.2s clip + 36.3s voice became a 72s video). End shortly after the voice.
+    voice_end = float(audio_clip.duration or 0) + 0.5
+    if voice_end > 0.5 and video_clip.duration > voice_end + 0.5:
+        logger.info(f"trimming video from {video_clip.duration:.2f}s to {voice_end:.2f}s (voice length + 0.5s)")
+        video_clip = video_clip.subclipped(0, voice_end)
 
     def make_textclip(text):
         return TextClip(
